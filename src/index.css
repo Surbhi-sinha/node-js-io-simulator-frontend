@@ -1,0 +1,55 @@
+@import url('./App.css');
+
+:root {
+  --bg-0: #0e1419;
+  --bg-1: #152028;
+  --bg-2: #1c2a33;
+  --ink: #e8f0f4;
+  --muted: #8aa0ad;
+  --line: rgba(232, 240, 244, 0.12);
+  --sync: #e8a54b;
+  --sync-dim: rgba(232, 165, 75, 0.18);
+  --async: #3db8a0;
+  --async-dim: rgba(61, 184, 160, 0.18);
+  --danger: #e07060;
+  --main: #7eb6d9;
+  --libuv: #c4a35a;
+  --callback: #9b8fd4;
+  --actual: #6ecf8e;
+  --simulated: #b0a090;
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  background: var(--bg-0);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
